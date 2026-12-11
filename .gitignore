@@ -19,4 +19,4 @@ venv/
 
 # Vector database
 storage/
-chroma/
+evaluation/manual_review_progress.csv
