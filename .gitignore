@@ -16,3 +16,7 @@ venv/
 # IDE
 .vscode/
 .idea/
+
+# Vector database
+storage/
+chroma/
